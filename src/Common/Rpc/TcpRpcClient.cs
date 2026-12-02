@@ -16,17 +16,12 @@ public class TcpRpcClient
         _options = options ?? RpcJson.Options;
     }
 
-    public Task<TResult?> CallAsync<TResult>(
-        string method,
-        CancellationToken ct = default)
+    public Task<TResult?> CallAsync<TResult>(string method, CancellationToken ct = default)
     {
         return CallAsync<EmptyRequest, TResult>(method, new EmptyRequest(), ct);
     }
 
-    public async Task<TResult?> CallAsync<TRequest, TResult>(
-        string method,
-        TRequest payload,
-        CancellationToken ct = default)
+    public async Task<TResult?> CallAsync<TRequest, TResult>(string method, TRequest payload, CancellationToken ct = default)
     {
         using var tcpClient = new TcpClient();
         await tcpClient.ConnectAsync(_endpoint.Address, _endpoint.Port, ct);

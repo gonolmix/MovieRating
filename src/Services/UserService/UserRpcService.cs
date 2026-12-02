@@ -14,10 +14,7 @@ public sealed class UserRpcService : BackgroundService
     private readonly ILogger<UserRpcService> _logger;
     private readonly TcpRpcServer _server;
 
-    public UserRpcService(
-        IServiceProvider services,
-        ILogger<UserRpcService> logger,
-        IConfiguration configuration)
+    public UserRpcService(IServiceProvider services, ILogger<UserRpcService> logger, IConfiguration configuration)
     {
         _services = services;
         _logger = logger;
