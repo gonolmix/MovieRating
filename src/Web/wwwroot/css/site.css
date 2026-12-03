@@ -1,31 +1,190 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+:root {
+    --bright-yellow: #FFD400;
+    --bright-yellow-text: #FFC400;
+    --bright-yellow-hover: #FFF3B0;
+    --border-yellow: #FFD400;
 }
 
 body {
-  margin-bottom: 60px;
+    background-color: #ffffff;
+    color: var(--bright-yellow-text);
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--bright-yellow-text);
+    font-weight: 600;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+a {
+    color: var(--bright-yellow-text);
 }
+
+.app-navbar {
+    background-color: #ffffff;
+    border-bottom: 2px solid var(--border-yellow);
+}
+
+.navbar-brand {
+    color: var(--bright-yellow-text);
+    font-weight: 700;
+}
+
+.nav-tabs {
+    border-bottom: 2px solid var(--border-yellow);
+}
+
+    .nav-tabs .nav-link {
+        color: var(--bright-yellow-text);
+    }
+
+        .nav-tabs .nav-link:hover {
+            color: #E6B800;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: var(--bright-yellow-text);
+            background-color: #ffffff;
+            border: 1px solid var(--border-yellow);
+            border-bottom-color: #ffffff;
+            font-weight: 700;
+        }
+
+.table {
+    background-color: #ffffff;
+    border: 1px solid var(--border-yellow);
+    color: var(--bright-yellow-text);
+}
+
+    .table thead th {
+        background-color: #ffffff;
+        color: var(--bright-yellow-text);
+        border-bottom: 2px solid var(--border-yellow);
+        text-transform: uppercase;
+        font-size: 0.85rem;
+    }
+
+    .table tbody td {
+        color: var(--bright-yellow-text);
+        border-color: #F5E7A0;
+    }
+
+    .table tbody tr:hover {
+        background-color: #FFFBEA;
+    }
+
+.btn-gold,
+.btn-outline-gold,
+.btn-danger {
+    border-radius: 6px;
+}
+
+.btn-gold {
+    background-color: #ffffff;
+    border: 2px solid var(--border-yellow);
+    color: var(--bright-yellow-text);
+}
+
+    .btn-gold:hover {
+        background-color: var(--bright-yellow);
+        border-color: var(--bright-yellow);
+        color: #000000;
+    }
+
+.btn-outline-gold {
+    background-color: #ffffff;
+    border: 1px solid var(--border-yellow);
+    color: var(--bright-yellow-text);
+}
+
+    .btn-outline-gold:hover {
+        background-color: var(--bright-yellow);
+        border-color: var(--bright-yellow);
+        color: #000000;
+    }
+
+.btn-danger {
+    background-color: #ffffff;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+}
+
+    .btn-danger:hover {
+        background-color: #dc3545;
+        border-color: #dc3545;
+        color: #ffffff;
+    }
+
+.form-label {
+    color: var(--bright-yellow-text);
+    font-weight: 600;
+}
+
+.form-control {
+    border: 1px solid #E6D69A;
+    color: #333333;
+}
+
+    .form-control:focus {
+        border-color: var(--border-yellow);
+        box-shadow: none;
+    }
+
+.modal-content {
+    border: 2px solid var(--border-yellow);
+    border-radius: 8px;
+}
+
+.modal-header {
+    background-color: #ffffff;
+    color: var(--bright-yellow-text);
+    border-bottom: 1px solid var(--border-yellow);
+}
+
+.modal-footer {
+    border-top: 1px solid #F0E4B0;
+}
+
+.pagination .page-link {
+    color: var(--bright-yellow-text);
+    border: 1px solid var(--border-yellow);
+    background-color: #ffffff;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--bright-yellow);
+    border-color: var(--bright-yellow);
+    color: #000000;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--bright-yellow-hover);
+}
+
+.card {
+    border: 1px solid var(--border-yellow);
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.card-header {
+    background-color: #ffffff;
+    color: var(--bright-yellow-text);
+    border-bottom: 1px solid var(--border-yellow);
+    font-weight: 700;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+    .section-header h4 {
+        margin: 0;
+    }
